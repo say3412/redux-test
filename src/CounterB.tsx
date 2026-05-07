@@ -1,5 +1,5 @@
 import { useDispatch } from "react-redux";
-import { decrease } from "./store";
+import { decrease } from "./countSlice";
 
 export default function CounterB() {
   const dispatch = useDispatch();
